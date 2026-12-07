@@ -1,0 +1,74 @@
+Copyright (c) 2026 Na Lou. All rights reserved.
+
+Storyteller
+
+This repository and everything in it, including the source code, game and
+lesson design, level structure, characters, artwork, 3D models, text, audio,
+prompts and documentation (together, the "Work"), is the proprietary work of
+Na Lou.
+
+NO LICENSE IS GRANTED. THE WORK IS NOT OPEN SOURCE.
+
+The Work is published on GitHub and GitHub Pages only so that people can look at it and
+use it in a web browser for personal, non-commercial purposes. Viewing the
+code here, or forking it on GitHub under GitHub's Terms of Service, does not
+give you any right to use it anywhere else.
+
+Without prior written permission from the copyright holder, you may not:
+
+  1. copy, reproduce or download the Work, in whole or in part, for any use
+     other than viewing it here or using it in a browser;
+  2. modify, translate or adapt the Work, or create derivative works from it,
+     including products that copy its design, structure, characters, levels,
+     mechanics or teaching method;
+  3. publish, distribute, re-host, sublicense, sell or rent the Work, or
+     otherwise make it available to others;
+  4. use the Work, in whole or in part, in any commercial, institutional or
+     educational product or service;
+  5. use the Work to train, fine-tune or evaluate machine-learning or
+     artificial-intelligence models, or to build datasets;
+  6. remove, hide or change this notice or any other copyright notice.
+
+Third-party components included in this repository, such as packages listed in package.json, remain under their
+own licenses, which are kept with them. Nothing in this notice limits those
+licenses, and those licenses do not extend to the rest of the Work.
+
+To ask for permission, contact the copyright holder through GitHub
+(https://github.com/nl-source).
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK.
+
+------------------------------------------------------------------------------
+
+版权所有 (c) 2026 Na Lou。保留所有权利。
+
+作品：Storyteller
+
+本仓库中的全部内容，包括源代码、游戏与课程设计、关卡结构、角色、美术、3D 模型、
+文字、音频、提示词和文档（统称“本作品”），均为 Na Lou 的专有作品。
+
+本作品不授予任何许可，不是开源项目。
+
+本作品放在 GitHub 和 GitHub Pages 上，仅供他人查看，并在浏览器中用于个人、非商业用途。
+在这里查看代码，或依照 GitHub 服务条款在 GitHub 上 fork，都不代表你获得了在其他地方
+使用本作品的任何权利。
+
+未经版权人事先书面许可，不得：
+
+  1. 复制、转载或下载本作品的全部或部分，用于在此查看或在浏览器中使用以外的任何用途；
+  2. 修改、翻译、改编本作品，或基于本作品创作衍生作品，包括照搬其设计、结构、
+     角色、关卡、玩法或教学方法的产品；
+  3. 发布、分发、重新托管、转授权、出售或出租本作品，或以其他方式向他人提供；
+  4. 将本作品的全部或部分用于任何商业、机构或教育类产品或服务；
+  5. 使用本作品训练、微调或评测机器学习或人工智能模型，或用于构建数据集；
+  6. 删除、遮盖或修改本声明或任何其他版权声明。
+
+本仓库中包含的第三方组件（例如 package.json 中列出的软件包）仍适用其各自的许可证，许可证与组件放在一起。
+本声明不限制这些许可证，这些许可证也不适用于本作品的其余部分。
+
+如需授权，请通过 GitHub（https://github.com/nl-source）联系版权人。
+
+本作品按“原样”提供，不附带任何明示或默示的保证。在任何情况下，版权人均不对因本作品
+或与本作品有关的任何索赔、损害或其他责任负责。
