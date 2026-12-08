@@ -4,7 +4,7 @@ Play it: https://nl-source.github.io/Storyteller/
 
 ## License · 版权
 
-**Copyright © 2026 DreamOral. All rights reserved. 版权所有，保留所有权利。**
+**Copyright © 2026 TellPop. All rights reserved. 版权所有，保留所有权利。**
 
 This project is **not open source**. The code, story and lesson design, characters, art and text are proprietary. You may use it in a browser, but you may not copy, modify, re-host, sell, or use any part of it (including its design or teaching method) in another product, or use it to train AI models, without written permission. See [LICENSE](LICENSE). Third-party packages keep their own licenses.
 
